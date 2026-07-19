@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap" rel="stylesheet">
+ 
+<link rel="stylesheet" href="style.css">
+</head>
+  <body>
+    <div class="main_box">
+      <input type="checkbox" id="check" />
+      <div class="btn_one">
+        <label for="check">
+          <i class="fa-solid fa-bars"></i>
+        </label>
+      </div>
+
+      <div class="sidebar_menu">
+        <div class="logo">
+          <a href="#">Apna College</a>
+        </div>
+
+        <div class="btn_two">
+          <label for="check" style="color: grey">
+            <i class="fa-solid fa-xmark"></i>
+          </label>
+        </div>
+
+        <div class="menu">
+          <ul>
+            <li>
+              <i class="fa-solid fa-image"></i>
+             <a href="#gallery">Gallery</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <a href="https://www.google.com/search?sca_esv=5a206a9c5c2a6b37&rlz=1C1VDKB_enIN969IN969&sxsrf=APpeQnuRfcZ8m1NoCiBIKUzV9k3NtgSWzw:1784301802509&udm=2&fbs=ABfTbFVyMZGZf1hfvX9uKjN_-G8c4u0nXx4bEIpwm1lnNH832VstEKsVDqPorK0Gahnm2no1YAFtlsByIZaJlK7yr6gIQnNXX16KI5TUYfGThGd0K-Ho2x3_GsK35WaBRMJoA3tlIpM9IN_P8G2V_YHrpTWIPvSNewkbmLcIeuzNrp6ldZISOeatzqzOiFcjF-6C6BXlyVb5tSVLutvdzNnVJJsrLv0juw&q=flower+photography+jpeg&sa=X&ved=2ahUKEwi51vCYgtqVAxUvh1YBHX2dNB0QtKgLegQIFBAB&biw=1536&bih=738&dpr=1.25" target="_blank">Shortcuts</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-photo-film"></i>
+              <a href="#Exhibits">Exhibits</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-calendar-days"></i>
+              <a href="#Events">Events</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-store"></i>
+              <a href="https://www.google.com/search?q=flowers+store&rlz=1C1VDKB_enIN969IN969&oq=flowers+store&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQABiABDIHCAIQABiABDIHCAMQABiABDIHCAQQABiABDIHCAUQABiABDIHCAYQABiABDIHCAcQABiABDIHCAgQABiABDIHCAkQABiABNIBCTk5MTJqMGoxNagCCLACAfEFJAEWTuGT86s&sourceid=chrome&source=chrome.rb&ie=UTF-8" target="_blank">Store</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone"></i>
+              <a href="#contact">Contact</a>
+            </li>
+            <li>
+              <i class="fa-regular fa-comments"></i>
+              <a href="#feedback">Feedback</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="social_media">
+          <ul>
+            <a href="#"><i class="fa-brands fa-facebook"></i></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          </ul>
+        </div>
+      </div>
+
+ <div id="gallery" class= "gallery_content">
+   <h2>Our Exhibit gallery</h2>
+    <table class="gallery_table">
+      <a href="#" class="close_gallery_btn"><i class="fa-solid fa-xmark"></i></a>
+      <tr>
+        <td><img src="f1.avif" alt="flower1"></td>
+       <td><img src="f2.avif" alt="flower2"></td>
+     </tr>
+     <tr>
+       <td><img src="f3.avif" alt="flower3"></td>
+       <td><img src="f4.avif" alt="flower4"></td>
+     </tr>
+   </table>
+  </div>
+  <div id="Exhibits" class="Exhibits_content">
+    <img src="exhibit.jpeg" alt=" exhibit img">
+    <a href="#" class="close_Exhibits_btn"><i class="fa-solid fa-xmark"></i></a>
+    <h2>The Botanical Collection</h2>
+    <p>Dive into a rare floral photography, highlighting extraordinary details,
+       vibrantmacro color spaces, and natural geometry.</p>
+  </div>
+  <div id="Events" class="Events_content">
+    <a href="#" class="close_Events_btn"><i class="fa-solid fa-xmark"></i></a>
+    <h2>Upcoming Events Calender</h2>
+    <p class="subtitle"> Join our exclusive floral showcases this season:</p>
+    <ul class="Events_list">
+      <li>
+     <div class="event_date"><span>24</span><br>JULY</div>
+       <div class="event_details">
+         <h3> &#127800; Macro Magic Exhibition</h3>
+         <p> A deep dive into high-magnification floral art shots.</p>
+       </div>
+      </li>
+      <li>
+        <div class="event_date"><span>18</span><br>AUG</div>
+       <div class="event_details">
+         <h3> &#128247; Creator Workshop</h3>
+         <p> Live session on camera lighting and focus stacking.</p>
+       </div>
+      </li>
+    </ul>
+    </div>
+    <div id="contact" class="contact_content">
+    <a href="#" class="close_contact_btn"><i class="fa-solid fa-xmark"></i></a>
+    <h2>Get in Touch</h2>
+    <p>📧 email@example.com</p>
+    <p>🌐 github.com/yourprofile</p>
+    <p>📍 Hyderabad, India</p>
+</div>
+
+<div id="feedback" class="feedback_content">
+    <a href="#" class="close_feedback_btn"><i class="fa-solid fa-xmark"></i></a>
+    <h2>Share Your Thoughts</h2>
+    <textarea placeholder="Type your feedback here..."></textarea>
+    <button class="submit_btn">Submit</button>
+</div>
+
+ </div>
+</body>
+</html>
